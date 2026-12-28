@@ -55,8 +55,6 @@ To evaluate only the approximation algorithms and baseline heuristics,
 add `--heuristic-only` to the command. This option does not require 
 a Gurobi license.
 
-The default Gurobi time limits are 3600 seconds for instances with 
-$n\leq20$ and 600 seconds for larger instances, with `MIPGap = 0.005`.
 
 ### Summarize computational results
 
