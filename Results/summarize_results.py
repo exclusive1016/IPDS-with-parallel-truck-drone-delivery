@@ -23,7 +23,7 @@ from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
 from openpyxl.utils import get_column_letter
 
 
-# Experimental design. Change these settings only if the actual design changes.
+# Experimental design.
 SCALES = (20, 50, 100, 200)
 DISTRIBUTIONS = ("Uniform", "Right-skewed", "Left-skewed")
 CAPACITIES = (0.25, 0.35, 0.45)
